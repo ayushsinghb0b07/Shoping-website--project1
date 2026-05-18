@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Prata&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+select,
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+input[type="search"],
+input[type="tel"],
+input[type="url"],
+input[type="date"],
+input[type="datetime-local"],
+input[type="time"],
+textarea {
+  border: 1px solid #ccc;
+  outline-color: #f9c4c4;
+  border-radius: 4px;
+  padding: 8px;
+  width: 100%;
+}
+
+input[type="checkbox"],
+input[type="file"] {
+  width: auto;
+  padding: 0;
+  border: none;
+}
+
+
+
+
+*{
+  font-family: 'Outfit'
+}
+
+.active {
+    background-color: #f9c4c4;
+    border-color: rgb(224, 50, 34);
+}
